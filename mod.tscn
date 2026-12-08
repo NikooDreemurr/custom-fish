@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cw72a1rf73d4n"]
+
+[ext_resource type="Script" uid="uid://ds44rfcseompy" path="res://mods/custom-fish/mod.gd" id="1_whgqe"]
+
+[node name="Mod" type="Node" unique_id=811406624]
+script = ExtResource("1_whgqe")
